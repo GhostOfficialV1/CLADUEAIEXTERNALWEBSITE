@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ihr Download startet...</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            display: inline-block;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Vielen Dank!</h1>
+    <p>Ihr Download sollte in Kürze automatisch starten.</p>
+    <p>Falls der Download nicht startet, klicken Sie bitte auf den folgenden Button:</p>
+    <a href="CLADUEAIEXTERNAL.zip" id="download-link" class="btn" download>Datei manuell herunterladen</a>
+</div>
+
+<script>
+    // Sobald die Seite vollständig geladen ist, wird diese Funktion ausgeführt
+    window.addEventListener('DOMContentLoaded', () => {
+        const downloadLink = document.getElementById('download-link');
+        
+        // Simuliere einen Klick auf den Download-Link
+        setTimeout(() => {
+            downloadLink.click();
+        }, 1000); // 1 Sekunde Verzögerung, damit der Benutzer die Seite wahrnehmen kann
+    });
+</script>
+
+</body>
+</html>
